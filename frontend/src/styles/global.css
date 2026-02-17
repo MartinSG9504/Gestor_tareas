@@ -1,0 +1,31 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f5f6fa;
+  color: #333;
+}
+
+/* Botones globales */
+button {
+  border: 1px solid #ccc;
+  background: #eee;
+  border-radius: 4px;
+  padding: 6px 10px;
+}
+
+button:hover {
+  background: #ddd;
+  cursor: pointer;
+}
+
+/* Formularios base */
+form input,
+form select,
+form button {
+  padding: 6px;
+}

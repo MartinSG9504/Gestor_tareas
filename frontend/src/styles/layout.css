@@ -1,0 +1,12 @@
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-content {
+  padding: 1rem;
+  flex: 1;
+  max-width: 900px;
+  margin: 0 auto;
+}
